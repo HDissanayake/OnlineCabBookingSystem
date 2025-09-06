@@ -1,0 +1,1 @@
+A simple console-based Online Cab Booking System built in **Java**, where users can register, book rides, view available drivers, and see ride history. Data persistence is handled using file storage (`.dat` files)
